@@ -1,4 +1,5 @@
 #include "random_enchants.h"
+#include "ObjectMgr.h"
 
 void rollPossibleEnchant(Player* player, Item* item)
 {
